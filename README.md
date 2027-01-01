@@ -24,6 +24,7 @@ Learning how to administer and troubleshoot Kubernetes through hands-on practice
 | Pending | scheduler does not have a node with enough CPU or memory | [cards/pending.md](cards/pending.md) |
 | ServiceWithNoEndpoints | service exists but calls are refused | [cards/servicewithnoendpoints.md](cards/servicewithnoendpoints.md) |
 | WrongTargetPort | service has ready endpoints, calls are failing with "connection refused" | [cards/wrongtargetport.md](cards/wrongtargetport.md) |
+| ServiceReachability | service has endpoint and port is correct, calls still fail | [cards/servicereachability.md](cards/servicereachability.md) |
 
 ## How each card is laid out
 
