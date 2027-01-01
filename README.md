@@ -22,6 +22,7 @@ Learning how to administer and troubleshoot Kubernetes through hands-on practice
 | CrashLoopBackOff | container starts, then its process exits | [cards/crashloopbackoff.md](cards/crashloopbackoff.md) |
 | RunContainerError | image pulled, but the process could not start at all (bad command) | [cards/runcontainererror.md](cards/runcontainererror.md) |
 | Pending | scheduler does not have a node with enough CPU or memory | [cards/pending.md](cards/pending.md) |
+| ServiceWithNoEndpoints | service exists but calls are refused | [cards/servicewithnoendpoints.md](cards/servicewithnoendpoints.md) |
 
 ## How each card is laid out
 
