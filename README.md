@@ -23,6 +23,7 @@ Learning how to administer and troubleshoot Kubernetes through hands-on practice
 | RunContainerError | image pulled, but the process could not start at all (bad command) | [cards/runcontainererror.md](cards/runcontainererror.md) |
 | Pending | scheduler does not have a node with enough CPU or memory | [cards/pending.md](cards/pending.md) |
 | ServiceWithNoEndpoints | service exists but calls are refused | [cards/servicewithnoendpoints.md](cards/servicewithnoendpoints.md) |
+| WrongTargetPort | service has ready endpoints, calls are failing with "connection refused" | [cards/wrongtargetport.md](cards/wrongtargetport.md) |
 
 ## How each card is laid out
 
